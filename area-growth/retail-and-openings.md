@@ -9,7 +9,7 @@ As of 2026-12-08 (CT). OPEN means a source says it is operating. Filed projects 
 ## OPEN (with dates)
 | Business | Date | Where | Source |
 |---|---|---|---|
-| LongHorn Steakhouse | 2026-02-16 | Burleson Crossing East | https://communityimpact.com/austin/bastrop-cedar-creek/dining/ |
+| LongHorn Steakhouse | 2026-02-16 | Burleson Crossing East | https://communityimpact.com/bastrop-cedar-creek/dining/ |
 | Chuy's | 2026-05-18 | Sendero | https://www.bastropedc.org/media-center/news/p/item/67700/bastrop-retail-boom-expands-sh-71-corridor |
 | Bastrop H-E-B plus! (about $30M renovation unveiled) | 2026-06 | Hasler Blvd | https://communityimpact.com/austin/bastrop-cedar-creek/development/2026/06/03/bastrops-h-e-b-plus-debuts-2-year-30m-renovation/ |
 | Texas Roadhouse | 2026-07-27 | Sendero | https://www.bastropedc.org/media-center/news/p/item/68513/texas-roadhouse-joins-bastrops-growing-dining-scene-july-27 |

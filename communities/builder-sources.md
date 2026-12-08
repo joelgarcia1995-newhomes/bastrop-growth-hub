@@ -19,7 +19,7 @@ Public pages only. Tag column maps to the snapshot file. Third-party pages (Jome
 | P4 | Perry Homes - Year End Sales Event 2026 (Austin) terms | https://www.perryhomes.com/promotion/year-end-sales-event-2026/austin | 2026-12-08 |
 | P5 | Perry Homes - plan 2049W (Colony 45') | https://www.perryhomes.com/new-homes/texas/austin/the-colony/the-colony-45/2049w | 2026-12-08 |
 | P6 | Jome (3rd party) - 142 Kildrummy Pass, Perry; page stamped verified Oct 6, 2026 | https://jome.com/new-home/tx/2695517-142-kildrummy-pass-bastrop-tx-78602 | 2026-12-08 (page data dated 2026-10-06) |
-| P7 | Jome (3rd party) - 320 Maddy Wy, Perry; page stamped verified Oct 11, 2026 | https://jome.com/new-home/tx/2589124-320-maddy-wy-bastrop-tx-78602 | 2026-12-08 (page data dated 2026-10-11) |
+| P7 | Jome (3rd party) - 320 Maddy Wy, Perry; page stamped verified Oct 11, 2026 | https://jome.com/new-home/tx/2589124-320-maddy-wy-bastrop-tx-78602 | 2026-12-08 (page data dated 2026-10-11; the page returned 404 on 2026-12-08 evening re-check) |
 | W1 | Westin Homes - The Colony community | https://www.westin-homes.com/communities/The-Colony-168843 | 2026-12-08 |
 | W2 | Westin Homes - Austin quick move-in inventory | https://www.westin-homes.com/inventory-homes/austin | 2026-12-08 |
 | D1 | Del Webb - Austin at Lost Pines community page | https://www.delwebb.com/homes/texas/austin/bastrop/del-webb-austin-at-lost-pines-211490 | 2026-12-08 |
