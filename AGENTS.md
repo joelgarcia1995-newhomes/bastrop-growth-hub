@@ -6,7 +6,7 @@ A shared, public-source research hub on **how Bastrop, Texas and the surrounding
 - **Maintainer:** Joel Garcia, Drees Homes onsite sales at The Colony (Bastrop, TX).
 - **Purpose:** shared for collaboration between local new-home sales pros. Everything here comes from public sources.
 - **Not here:** employer-internal data (sales numbers, pricing strategy, commission terms, contracts), buyer or lead information, or personal information. If you find any, tell the maintainer so it can be removed.
-- **Snapshot date:** 2026-12-08 (America/Chicago). Facts age. Check the "as of" date on every item.
+- **Snapshot date:** 2026-12-08 (America/Chicago). **Last audit:** 2026-12-18. Facts age. Check the "as of" date on every item. The builder snapshot is stale after its recheck-by date.
 
 ## Start here (reading order)
 1. `README.md` for the human overview.

@@ -2,7 +2,7 @@
 
 A public-source research hub on how Bastrop, TX and Central Texas are growing, built for local new-home sales pros and their AI assistants.
 
-**Maintained by:** Joel Garcia, Drees Homes at The Colony, Bastrop. **Snapshot:** 2026-12-08 (CT).
+**Maintained by:** Joel Garcia, Drees Homes at The Colony, Bastrop. **Snapshot:** 2026-12-08 (CT). **Last audit:** 2026-12-18 (CT): dates and status, links and structure. Facts were not re-verified unless the file says so.
 
 ## What's inside
 - **`area-growth/`**: employers (SpaceX, Boring, Samsung Taylor and others), retail openings (Sendero, Burleson Crossing East, H-E-B), SH 71 and other road work, Bastrop ISD, population and housing, data centers and power, a 2026 month-by-month timeline, and a watch list of upcoming dates.

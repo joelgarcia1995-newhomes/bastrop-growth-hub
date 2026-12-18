@@ -10,7 +10,8 @@ As of 2026-12-08 (CT). Attendance zones change. Always verify the exact address 
 
 ## 2026 tax-rate election
 - Bastrop ISD put a **1.3-cent voter-approval tax rate election (VATRE)** on the Nov 3, 2026 ballot. It was expected to raise about $6 million a year. The district's FAQ gave about $32 a year for a $378,000 home with the $140,000 homestead exemption. Sources: Community Impact (2026-08-31) https://communityimpact.com/bastrop-cedar-creek/education/bastrop-isd-seeks-first-tax-hike-in-21-years/ ; district page https://www.bisdtx.org/about-bisd/board-of-trustees/elections/vatre
-- **Result:** a Community Impact roundup (2026-11-12) reports Bastrop ISD's first proposed tax hike in 21 years was rejected. Secondary source; confirm the canvass with the county. https://communityimpact.com/central-austin/election/an-affordability-election-texans-largely-voted-down-tax-bond-measures-nov-3/
+- **Result:** a Community Impact roundup (2026-11-12) reports Bastrop ISD's first proposed tax hike in 21 years was rejected. Secondary source. https://communityimpact.com/central-austin/election/an-affordability-election-texans-largely-voted-down-tax-bond-measures-nov-3/
+- **Primary check:** the Bastrop ISD superintendent's message of Nov 4, 2026 on www.bisdtx.org says **Prop A failed with 33.67% support** (checked by the maintainer 2026-12-18; exact document URL not captured in this repo yet). FOX 7 (secondary) reported 7,630 for and 15,032 against, which works out to 33.67%. The county's official canvass (Clarity results) was not checked, so treat vote counts as unofficial.
 - Budget context: trustees adopted the 2026-27 budget June 16, 2026 with a planned $1.7 million draw from fund balance (same Aug 31 Community Impact story).
 
 ## Property tax bills
