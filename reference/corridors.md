@@ -21,7 +21,7 @@ Program page (Primary): https://www.txdot.gov/projects/projects-studies/austin/s
 |---|---|---|---|---|
 | Retail, dining, medical and other uses | About 500 acres within a 3-mile stretch across Sendero, Burleson Crossing East and Bastrop West | PLANNED | EDC (approved local), 2026-05-21 | https://www.bastropedc.org/media-center/news/p/item/67700/bastrop-retail-boom-expands-sh-71-corridor |
 | Sendero size | 75-acre mixed-use development | Partly OPEN (see `growth-milestones.md`) | Secondary — TBD — needs primary source (Community Impact summary linked from the EDC item) | Same EDC item |
-| Bastrop West | Ord. 2026-48 (future land use, 157.814 acres) and Ord. 2026-49 (PDD rezoning, about 157 and 221.825 acres at 169 FM 20) passed 5-0 on Nov 17, 2026 | PLANNED; minutes were draft | Primary (council packet, draft minutes pp. 270-277); final approval TBD — needs primary source | https://mccmeetings.blob.core.usgovcloudapi.net/bastroptx-pubu/MEET-Packet-3c879903a96c42949b712a7a5a15c56f.pdf |
+| Bastrop West | Ord. 2026-48 (future land use, 157.814 acres) and Ord. 2026-49 (PDD rezoning, about 157 and 221.825 acres at 169 FM 20) passed 5-0 on Nov 17, 2026 | PLANNED; minutes were draft | Primary (council packet, draft minutes pp. 270-277); Dec 8 approval of those minutes passed 4-0 per draft Dec 8 minutes (2026-12-18 audit); Nov 17 votes still unconfirmed | https://mccmeetings.blob.core.usgovcloudapi.net/bastroptx-pubu/MEET-Packet-3c879903a96c42949b712a7a5a15c56f.pdf |
 
 Openings and filings along the corridor (Sendero, Burleson Crossing East, Bastrop Grove) are in `growth-milestones.md` and `../area-growth/retail-and-openings.md`.
 
@@ -29,8 +29,7 @@ Openings and filings along the corridor (Sendero, Burleson Crossing East, Bastro
 | Item | Value | Verification | Source |
 |---|---|---|---|
 | Reopening | Reopened **to walkers (pedestrians)** Dec 3, 2026 | Secondary — TBD — needs primary source (City of Bastrop) | https://www.statesman.com/news/local/bastrop/article/bastrop-old-iron-bridge-reopens-22552973.php (Statesman, 2026-12-05) |
-| Time closed | About 11 years | Secondary — TBD — needs primary source | Statesman, same link |
-| Cost | Roughly $11.2M in design and construction contracts | Secondary — TBD — needs primary source | Statesman, same link |
+| Cost | UNVERIFIED. Local news reports about $11M; no official source found (2026-12-18 audit). Leave it out when talking to buyers | TBD — needs primary source | `../area-growth/retail-and-openings.md` |
 | Vehicle access | TBD — needs primary source. The repo says walkers only; don't describe it as open to cars | TBD — needs primary source | — |
 | Hours, rules, parking | TBD — needs primary source | TBD — needs primary source | — |
 | Owner / managing agency | TBD — needs primary source | TBD — needs primary source | — |
@@ -50,7 +49,7 @@ The repo describes SH 95 only as the route north through Elgin and Taylor. That 
 | Item | Value | Status | Verification | Source |
 |---|---|---|---|---|
 | FM 969 / FM 1209 signal | TxDOT: installation began in October, signal due "no later than Nov. 30." Estimated $1.12M for design, construction and state oversight, reported as funded by SpaceX | UNVERIFIED as operating (not confirmed live as of 2026-12-05) | Secondary — TBD — needs primary source | https://communityimpact.com/bastrop-cedar-creek/transportation/1-12m-in-upgrades-advance-at-fm-969-and-fm-1209/ ; https://bastropia.com/news/bastrop-county-road-transit-projects-carts-290-toll-fm-969-signal-status-dec-5-2026 |
-| Wastewater line serving SpaceX along FM 969 | Staff report: "is complete and will be put into service soon" (Resolution R-2026-182, consent item 8L, Dec 8, 2026) | Complete per staff; council vote TBD — needs primary source | Primary (council packet) | https://mccmeetings.blob.core.usgovcloudapi.net/bastroptx-pubu/MEET-Packet-3c879903a96c42949b712a7a5a15c56f.pdf |
+| Wastewater line serving SpaceX along FM 969 | Staff report: "is complete and will be put into service soon" (Resolution R-2026-182, consent item 8L, Dec 8, 2026) | Complete per staff; Dec 8 consent agenda passed 4-0 per draft Dec 8 minutes (2026-12-18 audit, URL not captured) | Primary (council packet) | https://mccmeetings.blob.core.usgovcloudapi.net/bastroptx-pubu/MEET-Packet-3c879903a96c42949b712a7a5a15c56f.pdf |
 
 ## Other regional roads named in the repo
 | Road | Note | Source |

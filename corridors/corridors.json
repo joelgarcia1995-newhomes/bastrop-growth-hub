@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "title": "Bastrop growth corridors: structured index",
-  "facts_as_of": "2026-12-08",
+  "facts_as_of": "2026-12-08, with 2026-12-18 audit updates where noted",
   "compiled_on": "2026-12-18",
   "recheck_by": "2027-01-08",
   "timezone": "America/Chicago",
@@ -212,9 +212,9 @@
             },
             {
               "id": "sh71-kung-fu-tea",
-              "claim": "Kung Fu Tea at Burleson Crossing East was hiring ahead of a November opening (Community Impact, 2026-10-20). The opening is not confirmed in this repo.",
+              "claim": "Kung Fu Tea at Burleson Crossing East was hiring ahead of a November opening (Community Impact, 2026-10-20). As of the 2026-12-18 audit the opening is not confirmed.",
               "status": "PLANNED / FILED",
-              "as_of": "2026-10-20",
+              "as_of": "2026-12-18",
               "perishable": true,
               "source_file": "area-growth/retail-and-openings.md",
               "source_section": "PLANNED / FILED",
@@ -235,8 +235,8 @@
                 }
               ],
               "status": null,
-              "status_note": "Passed 5-0 per draft minutes. The repo's status tags don't fit a vote recorded only in draft minutes. Council was to approve the minutes on 2026-12-08; final approval is not confirmed in this repo.",
-              "as_of": "2026-12-08",
+              "status_note": "Passed 5-0 per draft Nov 17 minutes. The Dec 8 consent agenda approving those minutes passed 4-0 per draft Dec 8 minutes (2026-12-18 audit; exact URL not captured). Nov 17 votes still treated as unconfirmed.",
+              "as_of": "2026-12-18",
               "perishable": true,
               "source_file": "area-growth/data-centers-and-power.md",
               "source_section": "City of Bastrop rules",
@@ -279,7 +279,7 @@
         "How the TxDOT 'SH 71 East' program area and the Bastrop EDC 'west-Bastrop SH 71' retail stretch relate. The repo does not say.",
         "Any opening date for Target at Sendero (held back: UNVERIFIED).",
         "Whether Kung Fu Tea opened in November 2026.",
-        "Whether council approved the Nov 17 draft minutes on 2026-12-08.",
+        "Final (non-draft) confirmation of the Nov 17 votes; the Dec 8 approval is known only from draft minutes.",
         "Status of the CTRMA 71 Toll Lane (no tag in the repo)."
       ]
     },
@@ -391,8 +391,8 @@
               "id": "fm969-wastewater",
               "claim": "A City of Bastrop staff report (Dec 8, 2026 consent item 8L, Resolution R-2026-182) says the wastewater line serving SpaceX along FM 969 'is complete and will be put into service soon.'",
               "status": null,
-              "status_note": "Line described as complete but not yet in service. The council vote on the consent agenda is not confirmed in this repo.",
-              "as_of": "2026-12-08",
+              "status_note": "Line described as complete but not yet in service; no in-service date published. Dec 8 consent agenda (incl. R-2026-182) passed 4-0 per draft Dec 8 minutes (2026-12-18 audit; exact URL not captured).",
+              "as_of": "2026-12-18",
               "perishable": true,
               "source_file": "area-growth/roads-and-infrastructure.md",
               "source_section": "Wastewater to SpaceX along FM 969",
@@ -433,27 +433,16 @@
           "facts": [
             {
               "id": "dt-old-iron-bridge",
-              "claim": "The Old Iron Bridge reopened to walkers on Dec 3, 2026, after about 11 years and roughly $11.2M in design and construction contracts.",
-              "figures": [
-                {
-                  "value": 11,
-                  "unit": "years",
-                  "qualifier": "about"
-                },
-                {
-                  "value": 11.2,
-                  "unit": "USD million",
-                  "qualifier": "roughly"
-                }
-              ],
+              "claim": "The Old Iron Bridge reopened to pedestrians with a ribbon cutting on Thursday, Dec. 3, 2026.",
               "status": "OPEN",
-              "status_note": "Open to pedestrians.",
-              "as_of": "2026-12-05",
+              "status_note": "Open to pedestrians. Don't describe it as open to cars.",
+              "as_of": "2026-12-18",
               "perishable": false,
               "source_file": "area-growth/retail-and-openings.md",
               "source_section": "Downtown",
               "source_url": "https://www.statesman.com/news/local/bastrop/article/bastrop-old-iron-bridge-reopens-22552973.php",
-              "source_tier": "secondary"
+              "source_tier": "secondary",
+              "caveat": "Cost left out: the 2026-12-18 audit found no official source for it (UNVERIFIED)."
             },
             {
               "id": "dt-storefront-rules",
@@ -484,7 +473,8 @@
       "unknowns": [
         "Downtown business openings or closings in 2026. Not in this repo.",
         "Whether the downtown storefront rules were adopted.",
-        "Bridge hours, events or vehicle access. Not in this repo."
+        "Bridge hours, events or vehicle access. Not in this repo.",
+        "The Old Iron Bridge's cost (no official source)."
       ]
     },
     {
@@ -543,7 +533,7 @@
             },
             {
               "id": "bisd-vatre-2026",
-              "claim": "Bastrop ISD put a 1.3-cent voter-approval tax rate election (VATRE) on the Nov 3, 2026 ballot, expected to raise about $6 million a year. A Community Impact roundup (2026-11-12) reports this first proposed tax hike in 21 years was rejected.",
+              "claim": "Bastrop ISD put a 1.3-cent voter-approval tax rate election (VATRE) on the Nov 3, 2026 ballot, expected to raise about $6 million a year. A Community Impact roundup (2026-11-12) reports this first proposed tax hike in 21 years was rejected. Per the Bastrop ISD superintendent's Nov 4, 2026 message, Prop A failed with 33.67% support.",
               "figures": [
                 {
                   "value": 1.3,
@@ -557,11 +547,15 @@
                 {
                   "value": 21,
                   "unit": "years"
+                },
+                {
+                  "value": 33.67,
+                  "unit": "percent support"
                 }
               ],
               "status": null,
-              "status_note": "Result is from a secondary source. Confirm the canvass with the county.",
-              "as_of": "2026-11-12",
+              "status_note": "District message checked in the 2026-12-18 audit; exact URL not captured. County canvass not checked, so vote counts are unofficial.",
+              "as_of": "2026-12-18",
               "perishable": false,
               "source_file": "area-growth/schools.md",
               "source_section": "2026 tax-rate election",
@@ -653,7 +647,7 @@
         }
       ],
       "unknowns": [
-        "The official canvass of the Nov 3, 2026 VATRE (the repo has a secondary report only).",
+        "The county's official canvass of the Nov 3, 2026 VATRE (the district says it failed).",
         "Total tax rate for any specific address. Not in this repo; it depends on jurisdictions and exemptions.",
         "Adelton MUD or PID details (not published on KB's page).",
         "Attendance zones for any address outside The Colony."
@@ -733,12 +727,17 @@
     {
       "item": "Bastropia's summary of data-center code details",
       "source_file": "area-growth/data-centers-and-power.md",
-      "reason": "Not checked against the ordinance text."
+      "reason": "Checked against the draft Ordinance 2026-50 in the 2026-12-18 audit and found incomplete (draft has 55 dBA residential and 65 dBA other). Final adopted text unconfirmed."
     },
     {
       "item": "Cedar Creek data-center acreage",
       "source_file": "area-growth/data-centers-and-power.md",
       "reason": "Tagged UNVERIFIED beyond the paywalled teaser."
+    },
+    {
+      "item": "Old Iron Bridge cost",
+      "source_file": "area-growth/retail-and-openings.md",
+      "reason": "UNVERIFIED per the 2026-12-18 audit; no official source."
     }
   ]
 }
