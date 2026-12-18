@@ -28,6 +28,8 @@ Public-source notes on what is changing around Bastrop. Snapshot 2026-12-08 (CT)
 | `data-centers-and-power.md` | Data-center rules, on-site power filings |
 | `watch-list.md` | Upcoming dates to check |
 
+Quick-look tables built from these files: [`../reference/`](../reference/README.md) (Bastrop ISD, corridors, milestones).
+
 ## Hard rules for this folder
 - No claim that SpaceX pays relocation costs and no transfer count. No source here supports either.
 - No drive-time promises. No appreciation predictions.

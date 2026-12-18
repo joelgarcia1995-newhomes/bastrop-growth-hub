@@ -18,7 +18,7 @@ Source: https://www.unlockmls.com/news/october-2026-central-texas-housing-report
 - **Bastrop County:** 93 sales (-15.5% year over year), median **$348,500** (+7.5%), 709 active listings (-9.2%), 86 pending (-21.1%), 7.8 months of inventory, 90.4% close-to-list.
 - **Austin-Round Rock-San Marcos MSA:** 2,114 sales (-11.4%), median $404,802 (-6.9%), 6.2 months of inventory.
 - Unlock says the metro drop reflects more lower-priced homes in the sales mix. 93 sales is a small sample, so don't read a trend into one month. The September county median was $340,000 (-1.2%).
-- The November report was not out as of 2026-12-07. Check the same site for it.
+- The November report was not out as of 2026-12-07. A 2026-12-18 search summary said it came out 2026-12-10, but the report was not read and no November figures are added here. Check https://www.unlockmls.com/news .
 
 ## National new-home context (Census, secondary to local data)
 - New residential sales: https://www.census.gov/construction/nrs/current/index.html (monthly, with wide margins of error; read the caveats on the page).
