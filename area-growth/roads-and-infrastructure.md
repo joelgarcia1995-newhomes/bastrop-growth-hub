@@ -19,7 +19,7 @@ Program page: https://www.txdot.gov/projects/projects-studies/austin/sh71-east-c
 - Source: City of Bastrop Dec 8 packet: https://mccmeetings.blob.core.usgovcloudapi.net/bastroptx-pubu/MEET-Packet-3c879903a96c42949b712a7a5a15c56f.pdf (council vote on the consent agenda not confirmed as of this snapshot).
 
 ## Old Iron Bridge
-- Reopened to pedestrians Dec 3, 2026. See `retail-and-openings.md`.
+- **OPEN:** reopened to pedestrians with a ribbon cutting on Thursday, Dec. 3, 2026. Status changed from the earlier fall-2026 target. Details and source: `retail-and-openings.md`.
 
 ## Regional connections
 - SH 71 west to Austin-Bergstrom International Airport and SH 130; SH 95 north through Elgin and Taylor. Source for the corridor description: TxDOT page above and Samsung Taylor page in `employers.md`.

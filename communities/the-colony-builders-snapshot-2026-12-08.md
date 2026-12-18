@@ -4,6 +4,7 @@ Source: public builder pages, colonytx.com and listed third-party sites, checked
 
 Drees Homes is the maintainer's builder and is not profiled here. Not covered, because no public source exists: monthly sales, vacant developed lots, future lots, earnest money, co-broke terms.
 
+> **Freshness note (audit 2026-12-18):** This is a point-in-time snapshot dated 2026-12-08. It was not re-checked in the audit. **Recheck-by: 2026-12-15. Treat it as stale now** for inventory, prices and incentives. Dates in it that have now passed: David Weekley 243 Maddy Way "ready 12/16/26"; Terrata promo rate "close by 12/20/26" (passes 2026-12-20); Sitterle offer "must contract by 11/30/2026" (already expired when checked). Offers that end 12/29-12/31/2026 (Perry, Terrata) also need a re-check.
 
 ## Ashton Woods
 
@@ -73,7 +74,7 @@ Drees Homes is the maintainer's builder and is not profiled here. Not covered, b
 
 - **Status at The Colony:** Active. colonytx.com [S3,S5] and Perry own pages [P1,P2,P3]. Models 178 (45') and 186 (60') Pinyon Pine Dr.
 - **Lot sizes / product widths:** 45' and 60' [P1,P2,P3].
-- **Quick move-in (spec) homes now:** 11 on colonytx.com: 10 under construction (Dec-Feb completion) + 1 available now (126 Kildrummy Pass) [S1]. Perry's own hub shows 'View 26 homes' (45') and 'View 34 homes' (60') [P1]; I could not read that list, so it may include plans. Treat 11 as the verified spec count.
+- **Quick move-in (spec) homes now:** 11 on colonytx.com: 10 under construction (Dec-Feb completion) + 1 available now (126 Kildrummy Pass) [S1]. Perry's own hub shows 'View 26 homes' (45') and 'View 34 homes' (60') [P1]; that list was not readable, so it may include plans. Treat 11 as the verified spec count.
 - **Current incentives (headline):** Up to $50,000 Flex Cash OR promo rate 5.49% FHA/VA (6.278% FHA APR, 5.563% VA APR) or 5.99% conventional (6.053% APR), plus Move-In Package up to $6,000 (fridge, washer/dryer, blinds). Close by 12/31/2026. Rates effective 9/30/2026. Rate/buydown portion requires Crestmark or Parkstone (Perry affiliates). Flex Cash capped by 6% seller-contribution limit [P4; S2].
 - **Incentives apply to to-be-built?:** Not per terms: offer is for 'a select Perry Homes inventory home' [P4]. Perry banner on plan pages reads 'Choose up to $50,000 in Flex Cash...' [P5] but terms limit to inventory.
 - **Incentives apply to spec / QMI?:** Yes, select inventory homes only, close by 12/31/2026 [P4].
@@ -83,7 +84,7 @@ Drees Homes is the maintainer's builder and is not profiled here. Not covered, b
 - **Base price range, to-be-built:** 45': from the $450s; 60': from the $550s [P1]. Example plan 2049W $475,900 [P5].
 - **Base plans:** Many 'W' designs (e.g. 1984W, 2049W, 2442W, 2593W, 2594W) on 45'; plan list not fully read [P5; P6; P7].
 - **Sq ft range:** 1,900 - 3,800 (plans); QMIs 1,984 - 3,593 [P1; S1].
-- **Model home address:** 178 Pinyon Pine Dr (45'), 186 Pinyon Pine Dr (60') / [P2; P3].
+- **Model home address:** 178 Pinyon Pine Dr (45'), 186 Pinyon Pine Dr (60') [P2; P3].
 
 ## Scott Felder Homes
 

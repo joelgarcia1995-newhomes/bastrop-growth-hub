@@ -26,12 +26,12 @@ As of 2026-12-08 (CT). OPEN means a source says it is operating. Filed projects 
 | Buffalo Wild Wings | Filing Nov 3 for a $250,000 renovation of a 4,659 sq ft space at Sendero. Bastrop EDC, 2026-11-05 | https://www.bastropedc.org/media-center/news/p/item/70332/buffalo-wild-wings-plans-bastrop-debut |
 | Starbucks (second Bastrop location) | Bastrop Grove retail center near Ascension Seton Bastrop Hospital; construction est. 2027-01-18 to 2027-04-05. Bastrop EDC, 2026-08-18 | https://www.bastropedc.org/media-center/news/p/item/68778/starbucks-to-open-new-spot-at-upcoming-bastrop-grove-retail-center |
 | Taco Casa | First county location, Chestnut Street near Film Alley. Bastrop EDC, 2026-10-14 | https://www.bastropedc.org/media-center/news/p/item/70011/taco-casa-plans-bastrop-debut |
-| Kung Fu Tea | Burleson Crossing East; hiring ahead of a November opening (Community Impact, 2026-10-20). Opening not confirmed here | https://communityimpact.com/bastrop-cedar-creek/dining/kung-fu-tea-nears-bastrop-debut/ |
+| Kung Fu Tea | Burleson Crossing East; hiring ahead of a November opening (Community Impact, 2026-10-20). As of the 2026-12-18 audit, the opening is not confirmed. UNVERIFIED | https://communityimpact.com/bastrop-cedar-creek/dining/kung-fu-tea-nears-bastrop-debut/ |
 | Target at Sendero | Publicly discussed. No formal opening announcement found. Treat as UNVERIFIED | none |
 
 ## Downtown
 - City proposed rules to bring more customer-facing businesses to downtown storefronts (Community Impact, 2026-10-16): https://communityimpact.com/bastrop-cedar-creek/government/bastrop-looks-to-boost-business-in-historic-downtown/
-- Old Iron Bridge reopened to walkers Dec 3, 2026 after about 11 years and roughly $11.2M in design and construction contracts (Statesman, 2026-12-05): https://www.statesman.com/news/local/bastrop/article/bastrop-old-iron-bridge-reopens-22552973.php
+- **OPEN:** Old Iron Bridge reopened to pedestrians with a ribbon cutting on Thursday, Dec. 3, 2026, after about 11 years and roughly $11.2M in design and construction contracts (Statesman, 2026-12-05): https://www.statesman.com/news/local/bastrop/article/bastrop-old-iron-bridge-reopens-22552973.php . The ribbon-cutting detail was confirmed by the maintainer on 2026-12-18. A City of Bastrop notice was not found in this audit.
 - Bastrop EDC's roundup of ten recent business updates (2026-11-12): https://www.bastropedc.org/media-center/news/p/item/70411/10-bastrop-business-updates-to-know
 
 More Bastrop EDC news: https://www.bastropedc.org/media-center/news
