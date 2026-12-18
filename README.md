@@ -7,8 +7,20 @@ A public-source research hub on how Bastrop, TX and Central Texas are growing, b
 ## What's inside
 - **`area-growth/`**: employers (SpaceX, Boring, Samsung Taylor and others), retail openings (Sendero, Burleson Crossing East, H-E-B), SH 71 and other road work, Bastrop ISD, population and housing, data centers and power, a 2026 month-by-month timeline, and a watch list of upcoming dates.
 - **`communities/`**: public facts on The Colony, KB Home's Adelton, and the builders listed at The Colony (public builder pages only, checked 2026-12-08).
+- **`reference/`**: quick-look tables for Bastrop ISD, the SH 71 / Old Iron Bridge / SH 95 corridors, and a dated milestone list, built only from facts already in this repo. Cells without a primary source say "TBD — needs primary source." Start at `reference/README.md`.
 - **`templates/`**: a blank builder CMA survey with field definitions, a research-brief template, and sourcing rules.
 - **`CHANGELOG.md`**: what changed and when.
+
+## Quick navigation
+| I need… | Go to |
+|---|---|
+| A one-table view of a topic | [`reference/README.md`](reference/README.md) |
+| Bastrop ISD campuses, VATRE, tax bills | [`reference/bastrop-isd.md`](reference/bastrop-isd.md) → [`area-growth/schools.md`](area-growth/schools.md) |
+| SH 71, Old Iron Bridge, SH 95 (TX-95), FM 969 / FM 1209 | [`reference/corridors.md`](reference/corridors.md) → [`area-growth/roads-and-infrastructure.md`](area-growth/roads-and-infrastructure.md) |
+| What opened, was filed or was announced, by date | [`reference/growth-milestones.md`](reference/growth-milestones.md) → [`area-growth/timeline-2026.md`](area-growth/timeline-2026.md) |
+| Upcoming dates | [`area-growth/watch-list.md`](area-growth/watch-list.md) |
+| The Colony and Adelton | [`communities/README.md`](communities/README.md) |
+| What still needs a primary source | [TBD register](reference/README.md#tbd-register-what-still-needs-a-primary-source) |
 
 ## Ground rules
 1. Every fact has a source link and a date.

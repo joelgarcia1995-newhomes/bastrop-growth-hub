@@ -3,6 +3,13 @@
 Newest first. Dates are America/Chicago.
 
 ## 2026-12-18
+- Added `reference/` with three derived tables, built only from facts already in this repo (no new research; facts stay as of the 2026-12-08 snapshot):
+  - `bastrop-isd.md`: district basics, campuses tied to The Colony and Adelton, the 2026 VATRE, budget and tax bills.
+  - `corridors.md`: SH 71 East segments, west-Bastrop SH 71 land use, Old Iron Bridge, SH 95 (TX-95), FM 969 / FM 1209.
+  - `growth-milestones.md`: baseline figures, dated 2026 milestones, undated milestones, pointer to the watch list.
+- Cells without a primary source are marked "TBD — needs primary source." `reference/README.md` lists every open TBD in one register.
+- Navigation: quick-navigation table in `README.md`; `reference/` added to the `AGENTS.md` reading order and folder map and to `area-growth/README.md`.
+- All 52 links in `reference/` already appear in `area-growth/` or `communities/`. No new citations were added.
 - Audit of freshness, citations, links and structure. Facts were not re-verified unless noted.
 - Old Iron Bridge: marked OPEN, with a ribbon cutting on Thu Dec 3, 2026 (`retail-and-openings.md`, `roads-and-infrastructure.md`, `timeline-2026.md`). The Statesman link is kept. The ribbon-cutting detail is maintainer-confirmed, and no city notice was found.
 - `watch-list.md`: marked the Dec 8, 10 and 14 rows PASSED, outcome not verified. Added follow-ups for the Unlock MLS November report and for Kung Fu Tea.

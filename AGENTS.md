@@ -14,14 +14,16 @@ A shared, public-source research hub on **how Bastrop, Texas and the surrounding
 3. `area-growth/README.md` for the growth index and status legend.
 4. `area-growth/timeline-2026.md` for what was announced, built and opened, month by month.
 5. `area-growth/employers.md`, `retail-and-openings.md`, `roads-and-infrastructure.md`, `schools.md`, `population-and-housing.md`, `data-centers-and-power.md`, `watch-list.md`.
-6. `communities/README.md`, then `the-colony.md`, `adelton-kb-home.md`, and the builder snapshot.
-7. `templates/` when you need to build a CMA survey or a research brief.
+6. `reference/README.md` for quick-look tables (Bastrop ISD, corridors, milestones) and the TBD register. The tables are derived; the `area-growth/` and `communities/` files win on any conflict.
+7. `communities/README.md`, then `the-colony.md`, `adelton-kb-home.md`, and the builder snapshot.
+8. `templates/` when you need to build a CMA survey or a research brief.
 
 ## Folder map
 | Folder | Contents |
 |---|---|
 | `area-growth/` | Employers, retail openings, roads, schools, population, data centers, timeline, watch list |
 | `communities/` | Public facts on The Colony, Adelton and the builders listed at The Colony |
+| `reference/` | Derived reference tables: Bastrop ISD, SH 71 / Old Iron Bridge / SH 95 corridors, dated growth milestones, TBD register |
 | `templates/` | Blank, generic workflows: builder CMA survey, research brief, sourcing rules |
 | `CHANGELOG.md` | Dated entries. Newest first |
 
@@ -33,6 +35,7 @@ A shared, public-source research hub on **how Bastrop, Texas and the surrounding
 - **Planned is not open.** Keep "announced", "under construction" and "open" separate. Use the status tags in `area-growth/README.md`.
 - **No promises.** Don't predict appreciation, drive times or job counts. Don't say SpaceX pays relocation or give a transfer count. No source here supports either.
 - **Re-check before quoting to a buyer.** Builder pages, incentives and spec homes change weekly. Open the source link first.
+- **TBD means no primary source yet.** A cell marked "TBD — needs primary source" has no primary backing in this repo. Repeat it as unknown, not as a fact.
 - **Secondary sources are labeled.** Bastropia, Community Impact summaries and third-party listing sites are marked as secondary. Prefer the primary source when one is linked.
 
 ## Contributing
