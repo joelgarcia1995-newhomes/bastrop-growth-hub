@@ -14,15 +14,18 @@ A shared, public-source research hub on **how Bastrop, Texas and the surrounding
 3. `area-growth/README.md` for the growth index and status legend.
 4. `area-growth/timeline-2026.md` for what was announced, built and opened, month by month.
 5. `area-growth/employers.md`, `retail-and-openings.md`, `roads-and-infrastructure.md`, `schools.md`, `population-and-housing.md`, `data-centers-and-power.md`, `watch-list.md`.
-6. `communities/README.md`, then `the-colony.md`, `adelton-kb-home.md`, and the builder snapshot.
-7. `templates/` when you need to build a CMA survey or a research brief.
+6. `corridors/README.md`, then `corridor-guide.md` (buyer-facing) or `corridors.json` (structured) for a by-corridor view.
+7. `communities/README.md`, then `the-colony.md`, `adelton-kb-home.md`, and the builder snapshot.
+8. `templates/` when you need to build a CMA survey or a research brief.
 
 ## Folder map
 | Folder | Contents |
 |---|---|
 | `area-growth/` | Employers, retail openings, roads, schools, population, data centers, timeline, watch list |
+| `corridors/` | Buyer-facing corridor guide and JSON index, built only from facts in this repo |
 | `communities/` | Public facts on The Colony, Adelton and the builders listed at The Colony |
 | `templates/` | Blank, generic workflows: builder CMA survey, research brief, sourcing rules |
+| `scripts/` | `check_corridors.py`: checks that corridor numbers and links match repo sources |
 | `CHANGELOG.md` | Dated entries. Newest first |
 
 ## How to use this repo
