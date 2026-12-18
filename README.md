@@ -6,6 +6,7 @@ A public-source research hub on how Bastrop, TX and Central Texas are growing, b
 
 ## What's inside
 - **`area-growth/`**: employers (SpaceX, Boring, Samsung Taylor and others), retail openings (Sendero, Burleson Crossing East, H-E-B), SH 71 and other road work, Bastrop ISD, population and housing, data centers and power, a 2026 month-by-month timeline, and a watch list of upcoming dates.
+- **`corridors/`**: a buyer-facing guide and a JSON index comparing SH 71, FM 969 / FM 1209, downtown and the Bastrop ISD and tax context. Built only from facts already in this repo.
 - **`communities/`**: public facts on The Colony, KB Home's Adelton, and the builders listed at The Colony (public builder pages only, checked 2026-12-08).
 - **`reference/`**: quick-look tables for Bastrop ISD, the SH 71 / Old Iron Bridge / SH 95 corridors, and a dated milestone list, built only from facts already in this repo. Cells without a primary source say "TBD — needs primary source." Start at `reference/README.md`.
 - **`templates/`**: a blank builder CMA survey with field definitions, a research-brief template, and sourcing rules.

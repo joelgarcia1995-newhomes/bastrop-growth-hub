@@ -3,6 +3,9 @@
 Newest first. Dates are America/Chicago.
 
 ## 2026-12-18
+- `corridors/`: added `corridor-guide.md` (buyer-facing), `corridors.json` (structured index) and `README.md`. Built only from facts already in this repo as of the 2026-12-08 snapshot. No new research and no re-checks. Re-check by 2027-01-08.
+- `scripts/check_corridors.py`: checks that each corridor fact's numbers and URLs appear in its cited repo file.
+- Gaps logged in `corridors/README.md`: no repo source places The Boring Company on FM 969; SH 71 East (TxDOT) and west-Bastrop SH 71 (EDC) are not reconciled; downtown coverage is thin.
 - Added `reference/` with three derived tables, built only from facts already in this repo (no new research; facts stay as of the 2026-12-08 snapshot):
   - `bastrop-isd.md`: district basics, campuses tied to The Colony and Adelton, the 2026 VATRE, budget and tax bills.
   - `corridors.md`: SH 71 East segments, west-Bastrop SH 71 land use, Old Iron Bridge, SH 95 (TX-95), FM 969 / FM 1209.

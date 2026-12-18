@@ -1,0 +1,744 @@
+{
+  "schema_version": "1.0",
+  "title": "Bastrop growth corridors: structured index",
+  "facts_as_of": "2026-12-08",
+  "compiled_on": "2026-12-18",
+  "recheck_by": "2027-01-08",
+  "timezone": "America/Chicago",
+  "how_built": "Every fact below was copied from an existing file in this repository. No outside source was fetched while compiling, and nothing was re-checked after 2026-12-08. Each fact names its repo source_file and the original source_url that file cites. Items the repo tags UNVERIFIED are listed under held_back without their figures.",
+  "rules": [
+    "Cite source_url and the as_of date when you repeat a fact.",
+    "Keep status values separate: OPEN, UNDER CONSTRUCTION, PLANNED / FILED and PROPOSED mean different things (see area-growth/README.md).",
+    "Do not predict appreciation, drive times, job counts or tax bills.",
+    "After recheck_by, treat every perishable fact as stale until its source is opened again."
+  ],
+  "status_legend_file": "area-growth/README.md",
+  "source_tier_values": {
+    "primary": "Agency, company, council packet, TxDOT, TDLR, TCEQ, Census or Bastrop ISD page",
+    "approved_local": "Bastrop EDC news",
+    "secondary": "Community Impact, Statesman, Bastropia, ABJ teaser, builder-community marketing site or third-party listing",
+    "watchdog": "Lost Pines Watch, an opposition group; attribute its framing to it"
+  },
+  "corridors": [
+    {
+      "id": "sh-71",
+      "name": "SH 71",
+      "scope_note": "The repo describes two different things on SH 71. (1) TxDOT's 'SH 71 East' road program. (2) A 'west-Bastrop SH 71 corridor' of retail, per Bastrop EDC. The repo does not say how the two overlap, so they are kept as separate groups here.",
+      "groups": [
+        {
+          "group": "TxDOT SH 71 East road program",
+          "facts": [
+            {
+              "id": "sh71-ross-kellam",
+              "claim": "Ross Road and Kellam Road overpasses are complete, and signals were removed from the SH 71 mainlanes.",
+              "status": "OPEN",
+              "as_of": "2026-12-08",
+              "perishable": false,
+              "source_file": "area-growth/roads-and-infrastructure.md",
+              "source_section": "SH 71 East (TxDOT)",
+              "source_url": "https://www.txdot.gov/projects/projects-studies/austin/sh71-east-corridor.html",
+              "source_tier": "primary"
+            },
+            {
+              "id": "sh71-tucker-hill",
+              "claim": "Tucker Hill Lane overpass and one-way frontage roads, about $58.5 million, expected through 2028 weather permitting. Community Impact (2026-10-21) puts completion at fall 2028.",
+              "figures": [
+                {
+                  "value": 58.5,
+                  "unit": "USD million",
+                  "qualifier": "about"
+                }
+              ],
+              "status": "UNDER CONSTRUCTION",
+              "as_of": "2026-12-08",
+              "perishable": true,
+              "source_file": "area-growth/roads-and-infrastructure.md",
+              "source_section": "SH 71 East (TxDOT)",
+              "source_url": "https://communityimpact.com/bastrop-cedar-creek/transportation/sh-71-update-where-3-bastrop-county-projects-stand/",
+              "source_tier": "secondary",
+              "caveat": "Completion date is an agency estimate."
+            },
+            {
+              "id": "sh71-pope-bend",
+              "claim": "Pope Bend Road (Cedar Creek) overpass, about $62.5 million in a TDLR/TABS registration dated 2026-09-29, construction estimated 2027-04 to 2029-03. Per Community Impact (2026-10-21), bids are scheduled to open 2027-01-06.",
+              "figures": [
+                {
+                  "value": 62.5,
+                  "unit": "USD million",
+                  "qualifier": "about"
+                }
+              ],
+              "key_dates": [
+                "2027-01-06"
+              ],
+              "status": "PLANNED / FILED",
+              "as_of": "2026-12-08",
+              "perishable": true,
+              "source_file": "area-growth/roads-and-infrastructure.md",
+              "source_section": "SH 71 East (TxDOT)",
+              "source_url": "https://communityimpact.com/bastrop-cedar-creek/transportation/sh-71-update-where-3-bastrop-county-projects-stand/",
+              "source_tier": "secondary",
+              "caveat": "Filing dates are estimates. Check the bid result after 2027-01-06."
+            },
+            {
+              "id": "sh71-fm1209",
+              "claim": "The FM 1209 project in the SH 71 East program is in final design; bids are expected in 2030.",
+              "status": "PLANNED / FILED",
+              "as_of": "2026-12-08",
+              "perishable": true,
+              "source_file": "area-growth/roads-and-infrastructure.md",
+              "source_section": "SH 71 East (TxDOT)",
+              "source_url": "https://communityimpact.com/bastrop-cedar-creek/transportation/sh-71-update-where-3-bastrop-county-projects-stand/",
+              "source_tier": "secondary"
+            },
+            {
+              "id": "sh71-toll-lane",
+              "claim": "CTRMA 71 Toll Lane: 4 miles each way on SH 71 from near Presidential Blvd to SH 130.",
+              "status": null,
+              "status_note": "The repo gives no status tag for this item.",
+              "as_of": "2026-12-08",
+              "perishable": false,
+              "source_file": "area-growth/roads-and-infrastructure.md",
+              "source_section": "SH 71 East (TxDOT)",
+              "source_url": "https://www.mobilityauthority.com/traveler-info/open-roads/71-toll-lane/",
+              "source_tier": "primary"
+            }
+          ]
+        },
+        {
+          "group": "West-Bastrop SH 71 retail stretch (Sendero, Burleson Crossing East, Bastrop West)",
+          "facts": [
+            {
+              "id": "sh71-retail-500-acres",
+              "claim": "About 500 acres of retail, dining, medical and other uses are planned within a 3-mile stretch, across Sendero, Burleson Crossing East and Bastrop West.",
+              "figures": [
+                {
+                  "value": 500,
+                  "unit": "acres",
+                  "qualifier": "about"
+                },
+                {
+                  "value": 3,
+                  "unit": "miles"
+                }
+              ],
+              "status": "PLANNED / FILED",
+              "as_of": "2026-05-21",
+              "perishable": false,
+              "source_file": "area-growth/retail-and-openings.md",
+              "source_section": "The west-Bastrop SH 71 corridor",
+              "source_url": "https://www.bastropedc.org/media-center/news/p/item/67700/bastrop-retail-boom-expands-sh-71-corridor",
+              "source_tier": "approved_local"
+            },
+            {
+              "id": "sh71-sendero-75-acres",
+              "claim": "Sendero is described as a 75-acre mixed-use development.",
+              "figures": [
+                {
+                  "value": 75,
+                  "unit": "acres"
+                }
+              ],
+              "status": null,
+              "as_of": "2026-05-21",
+              "perishable": false,
+              "source_file": "area-growth/retail-and-openings.md",
+              "source_section": "The west-Bastrop SH 71 corridor",
+              "source_url": "https://www.bastropedc.org/media-center/news/p/item/67700/bastrop-retail-boom-expands-sh-71-corridor",
+              "source_tier": "secondary",
+              "caveat": "From the Community Impact summary that the Bastrop EDC item links to."
+            },
+            {
+              "id": "sh71-openings-2026",
+              "claim": "Opened in 2026 at Sendero or Burleson Crossing East: LongHorn Steakhouse (2026-02-16, Burleson Crossing East); Chuy's (2026-05-18, Sendero); Texas Roadhouse (2026-07-27, Sendero); Crust Pizza Co. (2026-08, Sendero); Scooter's Coffee and The Toasted Yolk Cafe (2026-08-24, Sendero); McDonald's, second Bastrop location (2026-08-27, Sendero); Jersey Mike's and Einstein Bros. Bagels (by 2026-09, Sendero).",
+              "status": "OPEN",
+              "as_of": "2026-12-08",
+              "perishable": false,
+              "source_file": "area-growth/retail-and-openings.md",
+              "source_section": "OPEN (with dates)",
+              "source_url": "https://www.bastropedc.org/media-center/news/p/item/67700/bastrop-retail-boom-expands-sh-71-corridor",
+              "source_urls_other": [
+                "https://communityimpact.com/bastrop-cedar-creek/dining/",
+                "https://www.bastropedc.org/media-center/news/p/item/68513/texas-roadhouse-joins-bastrops-growing-dining-scene-july-27",
+                "https://communityimpact.com/bastrop-cedar-creek/dining/from-pizza-to-brunch-4-dining-spots-open-at-sendero-in-august/",
+                "https://communityimpact.com/bastrop-cedar-creek/dining/mcdonalds-brings-big-macs-to-bastrops-west-side/",
+                "https://communityimpact.com/dining/austin/bastrop-cedar-creek/"
+              ],
+              "source_tier": "secondary",
+              "caveat": "Each opening has its own link in the source file. The Bastrop EDC link covers Chuy's only."
+            },
+            {
+              "id": "sh71-burlington",
+              "claim": "Burlington: a $3.3M, 22,520 sq ft store at Burleson Crossing East; TDLR filing Oct 21; construction estimated 2026-11-09 to 2027-09-01. Dick's Sporting Goods is also named for the center.",
+              "figures": [
+                {
+                  "value": 3.3,
+                  "unit": "USD million"
+                },
+                {
+                  "value": 22520,
+                  "unit": "sq ft"
+                }
+              ],
+              "status": "PLANNED / FILED",
+              "as_of": "2026-10-26",
+              "perishable": true,
+              "source_file": "area-growth/retail-and-openings.md",
+              "source_section": "PLANNED / FILED",
+              "source_url": "https://www.bastropedc.org/media-center/news/p/item/70182/burlington-plans-33m-store-in-burleson-crossing-east",
+              "source_tier": "approved_local",
+              "caveat": "Filing dates are estimates."
+            },
+            {
+              "id": "sh71-buffalo-wild-wings",
+              "claim": "Buffalo Wild Wings: filing Nov 3 for a $250,000 renovation of a 4,659 sq ft space at Sendero.",
+              "figures": [
+                {
+                  "value": 250000,
+                  "unit": "USD"
+                },
+                {
+                  "value": 4659,
+                  "unit": "sq ft"
+                }
+              ],
+              "status": "PLANNED / FILED",
+              "as_of": "2026-11-05",
+              "perishable": true,
+              "source_file": "area-growth/retail-and-openings.md",
+              "source_section": "PLANNED / FILED",
+              "source_url": "https://www.bastropedc.org/media-center/news/p/item/70332/buffalo-wild-wings-plans-bastrop-debut",
+              "source_tier": "approved_local"
+            },
+            {
+              "id": "sh71-kung-fu-tea",
+              "claim": "Kung Fu Tea at Burleson Crossing East was hiring ahead of a November opening (Community Impact, 2026-10-20). The opening is not confirmed in this repo.",
+              "status": "PLANNED / FILED",
+              "as_of": "2026-10-20",
+              "perishable": true,
+              "source_file": "area-growth/retail-and-openings.md",
+              "source_section": "PLANNED / FILED",
+              "source_url": "https://communityimpact.com/bastrop-cedar-creek/dining/kung-fu-tea-nears-bastrop-debut/",
+              "source_tier": "secondary"
+            },
+            {
+              "id": "sh71-bastrop-west-ordinances",
+              "claim": "At the Nov 17, 2026 special council meeting, per draft minutes: Ordinance 2026-48 (Bastrop West future land use change, 157.814 acres) passed 5-0, and Ordinance 2026-49 (Bastrop West rezoning to a PDD on about 157 and 221.825 acres at 169 FM 20) passed 5-0. Ordinance 2026-50 (data-center permitted uses and standards) also passed 5-0 at that meeting.",
+              "figures": [
+                {
+                  "value": 157.814,
+                  "unit": "acres"
+                },
+                {
+                  "value": 221.825,
+                  "unit": "acres"
+                }
+              ],
+              "status": null,
+              "status_note": "Passed 5-0 per draft minutes. The repo's status tags don't fit a vote recorded only in draft minutes. Council was to approve the minutes on 2026-12-08; final approval is not confirmed in this repo.",
+              "as_of": "2026-12-08",
+              "perishable": true,
+              "source_file": "area-growth/data-centers-and-power.md",
+              "source_section": "City of Bastrop rules",
+              "source_url": "https://mccmeetings.blob.core.usgovcloudapi.net/bastroptx-pubu/MEET-Packet-3c879903a96c42949b712a7a5a15c56f.pdf",
+              "source_tier": "primary",
+              "caveat": "Say 'per draft minutes'. The repo does not link Bastrop West to any data-center project."
+            }
+          ]
+        },
+        {
+          "group": "Communities in this repo with an SH 71 description",
+          "facts": [
+            {
+              "id": "sh71-the-colony",
+              "claim": "The Colony is described as a master-planned community near SH 71 in Bastrop.",
+              "status": null,
+              "as_of": "2026-12-08",
+              "perishable": false,
+              "source_file": "communities/the-colony.md",
+              "source_section": "(intro)",
+              "source_url": null,
+              "source_tier": null,
+              "caveat": "The file's intro line has no link of its own. See communities/the-colony.md for its sources; prices, dues and inventory there change weekly."
+            },
+            {
+              "id": "sh71-adelton",
+              "claim": "KB Home's Adelton sales office is at 121 Vogel Ln (Hwy 71 and FM-20). Adelton is not part of The Colony.",
+              "status": null,
+              "as_of": "2026-12-08",
+              "perishable": false,
+              "source_file": "communities/adelton-kb-home.md",
+              "source_section": "(list)",
+              "source_url": "https://www.kbhome.com/new-homes-austin/adelton",
+              "source_tier": "primary"
+            }
+          ]
+        }
+      ],
+      "unknowns": [
+        "How the TxDOT 'SH 71 East' program area and the Bastrop EDC 'west-Bastrop SH 71' retail stretch relate. The repo does not say.",
+        "Any opening date for Target at Sendero (held back: UNVERIFIED).",
+        "Whether Kung Fu Tea opened in November 2026.",
+        "Whether council approved the Nov 17 draft minutes on 2026-12-08.",
+        "Status of the CTRMA 71 Toll Lane (no tag in the repo)."
+      ]
+    },
+    {
+      "id": "fm-969-fm-1209",
+      "name": "FM 969 / FM 1209 (SpaceX Starlink factory area)",
+      "scope_note": "Requested as the 'FM 969 / SpaceX-Boring corridor'. No file in this repo places The Boring Company on FM 969 or FM 1209, so Boring is not mapped to this corridor. The SpaceX facts below are tied to 858 FM 1209 or to FM 969 by the source file.",
+      "groups": [
+        {
+          "group": "SpaceX (Starlink factory, 858 FM 1209)",
+          "facts": [
+            {
+              "id": "fm969-spacex-tsif-grant",
+              "claim": "The Texas Governor's office announced a $17.3 million Texas Semiconductor Innovation Fund grant supporting a SpaceX expansion in Bastrop. The announcement describes more than 400 jobs and more than $280 million in capital investment.",
+              "figures": [
+                {
+                  "value": 17.3,
+                  "unit": "USD million"
+                },
+                {
+                  "value": 400,
+                  "unit": "jobs",
+                  "qualifier": "more than"
+                },
+                {
+                  "value": 280,
+                  "unit": "USD million",
+                  "qualifier": "more than"
+                }
+              ],
+              "status": "PLANNED / FILED",
+              "status_note": "Announced. Announcement date not captured in the repo; not independently tracked since.",
+              "as_of": "2026-12-08",
+              "perishable": false,
+              "source_file": "area-growth/employers.md",
+              "source_section": "SpaceX (Starlink factory, 858 FM 1209, Bastrop County)",
+              "source_url": "https://gov.texas.gov/news/post/governor-abbott-announces-texas-semiconductor-innovation-fund-grant-to-spacex",
+              "source_tier": "primary",
+              "caveat": "These are the announcement's figures, not a hiring count. No relocation or transfer claims (see AGENTS.md)."
+            },
+            {
+              "id": "fm969-spacex-20m-upgrade",
+              "claim": "Community Impact (2026-01-13) reported another roughly $20 million upgrade tied to SpaceX's Bastrop operations.",
+              "figures": [
+                {
+                  "value": 20,
+                  "unit": "USD million",
+                  "qualifier": "roughly"
+                }
+              ],
+              "status": null,
+              "as_of": "2026-01-13",
+              "perishable": false,
+              "source_file": "area-growth/employers.md",
+              "source_section": "SpaceX (Starlink factory, 858 FM 1209, Bastrop County)",
+              "source_url": "https://communityimpact.com/austin/bastrop-cedar-creek/development/2026/01/13/spacex-plans-20-million-upgrade-in-bastrop/",
+              "source_tier": "secondary"
+            },
+            {
+              "id": "fm969-spacex-turbines",
+              "claim": "SpaceX's TCEQ Air Quality Standard Permit application (dated 2026-09-24) covers four 37.16 MW gas turbines, about 149 MW in total, for internal use.",
+              "figures": [
+                {
+                  "value": 37.16,
+                  "unit": "MW each"
+                },
+                {
+                  "value": 149,
+                  "unit": "MW total",
+                  "qualifier": "about"
+                }
+              ],
+              "status": "PLANNED / FILED",
+              "status_note": "Application. The TCEQ registration letter is UNVERIFIED in the repo and is held back.",
+              "as_of": "2026-11-09",
+              "perishable": true,
+              "source_file": "area-growth/data-centers-and-power.md",
+              "source_section": "SpaceX on-site gas turbines (Starlink factory, 858 FM 1209)",
+              "source_url": "https://www.lostpineswatch.org/documents/spacex-egu-standard-permit-application-2026-09-24.pdf",
+              "source_tier": "watchdog",
+              "caveat": "The application PDF is hosted by Lost Pines Watch, an opposition group. Attribute its framing to it."
+            }
+          ]
+        },
+        {
+          "group": "Road and utility work",
+          "facts": [
+            {
+              "id": "fm969-signal",
+              "claim": "TxDOT said FM 969 / FM 1209 signal installation began in October with the signal due 'no later than Nov. 30.' Estimated $1.12M for design, construction and state oversight, reported as funded by SpaceX. As of 2026-12-05 the signal was not confirmed operating.",
+              "figures": [
+                {
+                  "value": 1.12,
+                  "unit": "USD million",
+                  "qualifier": "estimated"
+                }
+              ],
+              "status": "UNDER CONSTRUCTION",
+              "status_note": "Operating status not confirmed as of 2026-12-05. Do not say the signal works.",
+              "as_of": "2026-12-05",
+              "perishable": true,
+              "source_file": "area-growth/roads-and-infrastructure.md",
+              "source_section": "FM 969 / FM 1209 signal",
+              "source_url": "https://communityimpact.com/bastrop-cedar-creek/transportation/1-12m-in-upgrades-advance-at-fm-969-and-fm-1209/",
+              "source_tier": "secondary",
+              "caveat": "'Not confirmed live' comes from Bastropia (2026-12-05), a secondary source. Check with TxDOT or in person."
+            },
+            {
+              "id": "fm969-wastewater",
+              "claim": "A City of Bastrop staff report (Dec 8, 2026 consent item 8L, Resolution R-2026-182) says the wastewater line serving SpaceX along FM 969 'is complete and will be put into service soon.'",
+              "status": null,
+              "status_note": "Line described as complete but not yet in service. The council vote on the consent agenda is not confirmed in this repo.",
+              "as_of": "2026-12-08",
+              "perishable": true,
+              "source_file": "area-growth/roads-and-infrastructure.md",
+              "source_section": "Wastewater to SpaceX along FM 969",
+              "source_url": "https://mccmeetings.blob.core.usgovcloudapi.net/bastroptx-pubu/MEET-Packet-3c879903a96c42949b712a7a5a15c56f.pdf",
+              "source_tier": "primary",
+              "caveat": "The item does not describe what is discharged."
+            },
+            {
+              "id": "fm969-sh71-fm1209-bids",
+              "claim": "Where FM 1209 meets the SH 71 East program, the project is in final design with bids expected in 2030.",
+              "status": "PLANNED / FILED",
+              "as_of": "2026-12-08",
+              "perishable": true,
+              "source_file": "area-growth/roads-and-infrastructure.md",
+              "source_section": "SH 71 East (TxDOT)",
+              "source_url": "https://communityimpact.com/bastrop-cedar-creek/transportation/sh-71-update-where-3-bastrop-county-projects-stand/",
+              "source_tier": "secondary",
+              "caveat": "Same item as sh71-fm1209, cross-listed."
+            }
+          ]
+        }
+      ],
+      "unknowns": [
+        "Where The Boring Company operates in Bastrop County. Not in this repo.",
+        "SpaceX headcount, hiring timeline, relocation help and transfer counts. Not in this repo; do not claim them.",
+        "Whether the FM 969 / FM 1209 signal is operating.",
+        "When the FM 969 wastewater line enters service.",
+        "TCEQ's final action on the turbine application (held back: UNVERIFIED)."
+      ]
+    },
+    {
+      "id": "downtown-old-iron-bridge",
+      "name": "Downtown Bastrop / Old Iron Bridge",
+      "scope_note": "The repo's downtown coverage is thin: one opening and one proposal. It lists no downtown business openings.",
+      "groups": [
+        {
+          "group": "Downtown",
+          "facts": [
+            {
+              "id": "dt-old-iron-bridge",
+              "claim": "The Old Iron Bridge reopened to walkers on Dec 3, 2026, after about 11 years and roughly $11.2M in design and construction contracts.",
+              "figures": [
+                {
+                  "value": 11,
+                  "unit": "years",
+                  "qualifier": "about"
+                },
+                {
+                  "value": 11.2,
+                  "unit": "USD million",
+                  "qualifier": "roughly"
+                }
+              ],
+              "status": "OPEN",
+              "status_note": "Open to pedestrians.",
+              "as_of": "2026-12-05",
+              "perishable": false,
+              "source_file": "area-growth/retail-and-openings.md",
+              "source_section": "Downtown",
+              "source_url": "https://www.statesman.com/news/local/bastrop/article/bastrop-old-iron-bridge-reopens-22552973.php",
+              "source_tier": "secondary"
+            },
+            {
+              "id": "dt-storefront-rules",
+              "claim": "The City proposed rules to bring more customer-facing businesses to downtown storefronts.",
+              "status": "PROPOSED",
+              "as_of": "2026-10-16",
+              "perishable": true,
+              "source_file": "area-growth/retail-and-openings.md",
+              "source_section": "Downtown",
+              "source_url": "https://communityimpact.com/bastrop-cedar-creek/government/bastrop-looks-to-boost-business-in-historic-downtown/",
+              "source_tier": "secondary",
+              "caveat": "No adoption vote is recorded in this repo."
+            },
+            {
+              "id": "dt-edc-roundup",
+              "claim": "Bastrop EDC published a roundup of ten recent business updates on 2026-11-12. The repo lists it as a pointer only and takes no facts from it.",
+              "status": null,
+              "as_of": "2026-11-12",
+              "perishable": true,
+              "source_file": "area-growth/retail-and-openings.md",
+              "source_section": "Downtown",
+              "source_url": "https://www.bastropedc.org/media-center/news/p/item/70411/10-bastrop-business-updates-to-know",
+              "source_tier": "approved_local"
+            }
+          ]
+        }
+      ],
+      "unknowns": [
+        "Downtown business openings or closings in 2026. Not in this repo.",
+        "Whether the downtown storefront rules were adopted.",
+        "Bridge hours, events or vehicle access. Not in this repo."
+      ]
+    },
+    {
+      "id": "bisd-tax-context",
+      "name": "Bastrop ISD and tax-rate context",
+      "scope_note": "Not a geographic corridor. It applies across all of them. Attendance zones and tax rates depend on the exact address.",
+      "groups": [
+        {
+          "group": "Bastrop ISD",
+          "facts": [
+            {
+              "id": "bisd-source-of-record",
+              "claim": "Bastrop ISD's own site is the source of record for attendance zones. The 2026-27 school year began Aug 13, 2026.",
+              "status": null,
+              "as_of": "2026-12-08",
+              "perishable": false,
+              "source_file": "area-growth/schools.md",
+              "source_section": "(list)",
+              "source_url": "https://www.bisdtx.org/calendar",
+              "source_tier": "primary"
+            },
+            {
+              "id": "bisd-colony-oaks",
+              "claim": "Colony Oaks Elementary (PreK-5, 601 Sam Houston Dr) is inside The Colony.",
+              "status": null,
+              "as_of": "2026-12-08",
+              "perishable": false,
+              "source_file": "area-growth/schools.md",
+              "source_section": "(list)",
+              "source_url": "https://coe.bisdtx.org/",
+              "source_tier": "primary"
+            },
+            {
+              "id": "bisd-colony-secondary-by-section",
+              "claim": "Per colonytx.com: the gated section of The Colony lists Creekside Middle School and Cedar Creek High School; the New Colony / Riverside sections list Riverside or Bastrop Middle School and Bastrop High School.",
+              "status": null,
+              "as_of": "2026-12-08",
+              "perishable": true,
+              "source_file": "area-growth/schools.md",
+              "source_section": "(list)",
+              "source_url": "https://www.colonytx.com/our-schools/",
+              "source_tier": "secondary",
+              "caveat": "Community marketing site, not the district. Confirm the address with Bastrop ISD."
+            },
+            {
+              "id": "bisd-adelton",
+              "claim": "Adelton is zoned to Bastrop ISD, per KB Home's page.",
+              "status": null,
+              "as_of": "2026-12-08",
+              "perishable": true,
+              "source_file": "communities/adelton-kb-home.md",
+              "source_section": "(list)",
+              "source_url": "https://www.kbhome.com/new-homes-austin/adelton",
+              "source_tier": "primary",
+              "caveat": "Builder page. Confirm the address with the district."
+            },
+            {
+              "id": "bisd-vatre-2026",
+              "claim": "Bastrop ISD put a 1.3-cent voter-approval tax rate election (VATRE) on the Nov 3, 2026 ballot, expected to raise about $6 million a year. A Community Impact roundup (2026-11-12) reports this first proposed tax hike in 21 years was rejected.",
+              "figures": [
+                {
+                  "value": 1.3,
+                  "unit": "cents"
+                },
+                {
+                  "value": 6,
+                  "unit": "USD million per year",
+                  "qualifier": "about"
+                },
+                {
+                  "value": 21,
+                  "unit": "years"
+                }
+              ],
+              "status": null,
+              "status_note": "Result is from a secondary source. Confirm the canvass with the county.",
+              "as_of": "2026-11-12",
+              "perishable": false,
+              "source_file": "area-growth/schools.md",
+              "source_section": "2026 tax-rate election",
+              "source_url": "https://communityimpact.com/central-austin/election/an-affordability-election-texans-largely-voted-down-tax-bond-measures-nov-3/",
+              "source_urls_other": [
+                "https://www.bisdtx.org/about-bisd/board-of-trustees/elections/vatre",
+                "https://communityimpact.com/bastrop-cedar-creek/education/bastrop-isd-seeks-first-tax-hike-in-21-years/"
+              ],
+              "source_tier": "secondary"
+            },
+            {
+              "id": "bisd-budget-2026-27",
+              "claim": "Trustees adopted the 2026-27 budget on June 16, 2026 with a planned $1.7 million draw from fund balance.",
+              "figures": [
+                {
+                  "value": 1.7,
+                  "unit": "USD million"
+                }
+              ],
+              "status": null,
+              "as_of": "2026-08-31",
+              "perishable": false,
+              "source_file": "area-growth/schools.md",
+              "source_section": "2026 tax-rate election",
+              "source_url": "https://communityimpact.com/bastrop-cedar-creek/education/bastrop-isd-seeks-first-tax-hike-in-21-years/",
+              "source_tier": "secondary"
+            }
+          ]
+        },
+        {
+          "group": "Property tax",
+          "facts": [
+            {
+              "id": "tax-bills-2026",
+              "claim": "Bastrop County mailed about 75,660 tax records starting the week of 2026-11-23, due 2027-02-01. Per Community Impact: the county rate is up; Bastrop ISD and the road district are down; the city is slightly up.",
+              "figures": [
+                {
+                  "value": 75660,
+                  "unit": "tax records",
+                  "qualifier": "about"
+                }
+              ],
+              "key_dates": [
+                "2027-02-01"
+              ],
+              "status": null,
+              "as_of": "2026-11-23",
+              "perishable": true,
+              "source_file": "area-growth/schools.md",
+              "source_section": "Property tax bills",
+              "source_url": "https://communityimpact.com/bastrop-cedar-creek/government/bastrop-county-tax-bills-are-on-the-way-here-s-what-to-know/",
+              "source_tier": "secondary",
+              "caveat": "Direction of change only. The repo does not record the rates themselves; open the Bastrop CAD PDF."
+            },
+            {
+              "id": "tax-cad-rates-pdf",
+              "claim": "Bastrop CAD posted its 2020-2026 tax-rate table in 2026-11. Use it for any jurisdiction's rate.",
+              "status": null,
+              "as_of": "2026-11",
+              "perishable": false,
+              "source_file": "area-growth/schools.md",
+              "source_section": "Property tax bills",
+              "source_url": "https://bastropcad.org/wp-content/uploads/sites/26/2026/11/Bastrop-County-Tax-Rates-2020-2026-1.pdf",
+              "source_tier": "primary"
+            },
+            {
+              "id": "tax-colony-mud",
+              "claim": "2026 MUD rates at The Colony: MUD #1A, 1B, 1C, 1D, 1F and 1G are $0.85 per $100; #1E is $0.715 per $100.",
+              "figures": [
+                {
+                  "value": 0.85,
+                  "unit": "USD per 100 USD valuation"
+                },
+                {
+                  "value": 0.715,
+                  "unit": "USD per 100 USD valuation"
+                }
+              ],
+              "status": null,
+              "as_of": "2026-11",
+              "perishable": false,
+              "source_file": "communities/the-colony.md",
+              "source_section": "HOA, MUD and taxes",
+              "source_url": "https://bastropcad.org/wp-content/uploads/sites/26/2026/11/Bastrop-County-Tax-Rates-2020-2026-1.pdf",
+              "source_tier": "primary",
+              "caveat": "MUD rate only. The total rate depends on the address's jurisdictions and exemptions. Don't quote one total for the whole community."
+            }
+          ]
+        }
+      ],
+      "unknowns": [
+        "The official canvass of the Nov 3, 2026 VATRE (the repo has a secondary report only).",
+        "Total tax rate for any specific address. Not in this repo; it depends on jurisdictions and exemptions.",
+        "Adelton MUD or PID details (not published on KB's page).",
+        "Attendance zones for any address outside The Colony."
+      ]
+    }
+  ],
+  "countywide_context": [
+    {
+      "id": "pop-county-2025",
+      "claim": "Bastrop County population estimate, July 1, 2025 (Census V2025): 118,908, up 22.3% from the April 1, 2020 estimates base of 97,229.",
+      "figures": [
+        {
+          "value": 118908,
+          "unit": "people"
+        },
+        {
+          "value": 22.3,
+          "unit": "percent"
+        },
+        {
+          "value": 97229,
+          "unit": "people"
+        }
+      ],
+      "as_of": "2026-12-08",
+      "perishable": false,
+      "source_file": "area-growth/population-and-housing.md",
+      "source_section": "Population",
+      "source_url": "https://www.census.gov/quickfacts/bastropcountytexas",
+      "source_tier": "primary",
+      "caveat": "Read through a search snippet, not a direct fetch. Don't mix with Texas Demographic Center figures."
+    }
+  ],
+  "not_assigned_to_a_corridor": [
+    {
+      "item": "Bastrop H-E-B plus! renovation (Hasler Blvd)",
+      "source_file": "area-growth/retail-and-openings.md",
+      "reason": "The repo gives a street, not a corridor."
+    },
+    {
+      "item": "Starbucks at Bastrop Grove, near Ascension Seton Bastrop Hospital",
+      "source_file": "area-growth/retail-and-openings.md",
+      "reason": "The repo gives no corridor."
+    },
+    {
+      "item": "Taco Casa, Chestnut Street near Film Alley",
+      "source_file": "area-growth/retail-and-openings.md",
+      "reason": "The repo does not call this downtown."
+    },
+    {
+      "item": "Lupita's Kitchen, Cedar Creek",
+      "source_file": "area-growth/retail-and-openings.md",
+      "reason": "The repo gives no corridor."
+    },
+    {
+      "item": "Cedar Creek-area data-center projects",
+      "source_file": "area-growth/data-centers-and-power.md",
+      "reason": "UNVERIFIED, paywalled teaser."
+    }
+  ],
+  "held_back": [
+    {
+      "item": "The Boring Company funding figures",
+      "source_file": "area-growth/employers.md",
+      "reason": "Tagged UNVERIFIED (paywalled ABJ teaser). Location not in repo."
+    },
+    {
+      "item": "Target at Sendero",
+      "source_file": "area-growth/retail-and-openings.md",
+      "reason": "Tagged UNVERIFIED. No formal announcement found."
+    },
+    {
+      "item": "TCEQ registration letter for SpaceX turbines",
+      "source_file": "area-growth/data-centers-and-power.md",
+      "reason": "Tagged UNVERIFIED. No public link captured."
+    },
+    {
+      "item": "Bastropia's summary of data-center code details",
+      "source_file": "area-growth/data-centers-and-power.md",
+      "reason": "Not checked against the ordinance text."
+    },
+    {
+      "item": "Cedar Creek data-center acreage",
+      "source_file": "area-growth/data-centers-and-power.md",
+      "reason": "Tagged UNVERIFIED beyond the paywalled teaser."
+    }
+  ]
+}
