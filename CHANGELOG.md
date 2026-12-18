@@ -10,6 +10,12 @@ Newest first. Dates are America/Chicago.
 - `the-colony.md`: Winter Fest (Dec 11) marked as passed, and the inventory count now carries its date.
 - CMA CSV: quoted the "Base price range, to-be-built" field so it matches the Markdown template.
 - README and AGENTS: added the last-audit date.
+- Primary-source follow-up (facts checked by the maintainer on 2026-12-18; exact URLs for the Dec 16 and Nov 17 packets, the BISD message and the news articles still need to be added):
+  - Dec 8 consent agenda passed 4-0, per the draft Dec 8 minutes. It included the Nov 17 minutes and R-2026-182.
+  - Ordinance 2026-50 draft: CUP in Industrial, not allowed in General Commercial, 55 dBA residential / 65 dBA other, cooling and water standards. The final Nov 17 vote is still unconfirmed.
+  - Bastrop ISD Prop A failed with 33.67% support (district message, Nov 4). The county canvass was not checked.
+  - Old Iron Bridge cost changed from $11.2M to "about $11M, per local news", marked UNVERIFIED.
+  - TCEQ 185366 and the Dec 14 Commissioners Court outcome stay PENDING.
 - Correction to the 2026-12-08 link-check note: 81 + 18 + 1 = 100, not 101. A recount on 2026-12-18 found 100 unique URLs.
 
 ## 2026-12-08

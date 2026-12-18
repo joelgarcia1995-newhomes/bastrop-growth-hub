@@ -31,7 +31,10 @@ As of 2026-12-08 (CT). OPEN means a source says it is operating. Filed projects 
 
 ## Downtown
 - City proposed rules to bring more customer-facing businesses to downtown storefronts (Community Impact, 2026-10-16): https://communityimpact.com/bastrop-cedar-creek/government/bastrop-looks-to-boost-business-in-historic-downtown/
-- **OPEN:** Old Iron Bridge reopened to pedestrians with a ribbon cutting on Thursday, Dec. 3, 2026, after about 11 years and roughly $11.2M in design and construction contracts (Statesman, 2026-12-05): https://www.statesman.com/news/local/bastrop/article/bastrop-old-iron-bridge-reopens-22552973.php . The ribbon-cutting detail was confirmed by the maintainer on 2026-12-18. A City of Bastrop notice was not found in this audit.
+- **OPEN:** Old Iron Bridge reopened to pedestrians with a ribbon cutting on Thursday, Dec. 3, 2026. Sources:
+  - Statesman (2026-12-05, secondary): https://www.statesman.com/news/local/bastrop/article/bastrop-old-iron-bridge-reopens-22552973.php
+  - Community Impact (2026-11-19, secondary) and the Elgin Courier (2026-12-07, secondary). Both report the cost at **about $11M**. Their URLs are not captured here; they were checked by the maintainer on 2026-12-18.
+  - **Cost is UNVERIFIED.** No official source was found for the Statesman's "$11.2M". The City's page (https://www.cityofbastrop.org/page/oldironbridge) holds only the FY 2022 RAISE grant application, which shows $13.3M. That is an older application figure, not the final cost. Say "about $11M, per local news" or leave the cost out.
 - Bastrop EDC's roundup of ten recent business updates (2026-11-12): https://www.bastropedc.org/media-center/news/p/item/70411/10-bastrop-business-updates-to-know
 
 More Bastrop EDC news: https://www.bastropedc.org/media-center/news
