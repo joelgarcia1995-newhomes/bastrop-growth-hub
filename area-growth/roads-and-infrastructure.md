@@ -16,10 +16,11 @@ Program page: https://www.txdot.gov/projects/projects-studies/austin/sh71-east-c
 
 ## Wastewater to SpaceX along FM 969
 - City of Bastrop Dec 8, 2026 consent item 8L (Resolution R-2026-182) amends the 2024 wastewater agreement with Corix Utilities (now Texas Water Utilities). The staff report says the line serving SpaceX along FM 969 "is complete and will be put into service soon," and that staff wanted a clearer definition of "discharge of industrial waste." The item does not describe what is discharged.
-- Source: City of Bastrop Dec 8 packet: https://mccmeetings.blob.core.usgovcloudapi.net/bastroptx-pubu/MEET-Packet-3c879903a96c42949b712a7a5a15c56f.pdf (council vote on the consent agenda not confirmed as of this snapshot).
+- Source: City of Bastrop Dec 8 packet: https://mccmeetings.blob.core.usgovcloudapi.net/bastroptx-pubu/MEET-Packet-3c879903a96c42949b712a7a5a15c56f.pdf
+- **Update 2026-12-18:** the Dec 8 consent agenda, including R-2026-182, passed 4-0 per the **draft Dec 8 minutes** in the City's Dec 16, 2026 special-meeting packet (checked by the maintainer 2026-12-18; exact document URL not captured in this repo yet). The line is described as complete and going into service soon. No in-service date is published.
 
 ## Old Iron Bridge
-- Reopened to pedestrians Dec 3, 2026. See `retail-and-openings.md`.
+- **OPEN:** reopened to pedestrians with a ribbon cutting on Thursday, Dec. 3, 2026. Status changed from the earlier fall-2026 target. Cost figures are secondary only. Details and source: `retail-and-openings.md`.
 
 ## Regional connections
 - SH 71 west to Austin-Bergstrom International Airport and SH 130; SH 95 north through Elgin and Taylor. Source for the corridor description: TxDOT page above and Samsung Taylor page in `employers.md`.

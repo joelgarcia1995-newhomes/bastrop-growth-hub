@@ -6,7 +6,7 @@ Master-planned community near SH 71 in Bastrop. Facts as published, checked 2026
 - Nine builders on the colonytx.com nav: Ashton Woods, David Weekley, Del Webb, Drees, Perry, Scott Felder, Sitterle, Terrata, Westin. Lennar also has its own plan pages for "Ridgepointe and Claremont Collections at The Colony," but is not on the nav (UNVERIFIED). Sources: https://www.colonytx.com/the-benefits-of-buying-new-why-new-construction-at-the-colony-makes-sense/ ; https://www.colonytx.com/inside-the-colonys-builder-lineup-finding-the-right-floorplan-for-your-family/
 - Ashton Woods shows The Colony as "Sold Out" on its own site: https://www.ashtonwoods.com/austin/the-colony
 - Inventory and incentives per builder: `the-colony-builders-snapshot-2026-12-08.md`.
-- Community inventory page (37 homes at the time checked): https://www.colonytx.com/available-homes/
+- Community inventory page (37 homes as of 2026-12-08; re-check before quoting): https://www.colonytx.com/available-homes/
 
 ## Schools
 - Bastrop ISD. Colony Oaks Elementary (PreK-5, 601 Sam Houston Dr) is on site. Middle and high school depend on the section. See `../area-growth/schools.md`. Source: https://www.colonytx.com/our-schools/
@@ -20,7 +20,7 @@ Master-planned community near SH 71 in Bastrop. Facts as published, checked 2026
 ## Amenities and updates
 - **Treehouse amenity center:** reported open as of September 2026 (local update; see Joel Garcia's Colony blog): https://thecolonybastroptexas.netlify.app/blog/bastrop-texas-growth-central-texas-2026/
 - **Trading Post food-truck site, Phase 1:** under construction next to Lake House Park with a developer target of Q1 2027 (Community Impact sponsored content, 2026-10-09): https://communityimpact.com/sponsored/the-colony-unveils-new-amenity-center-details-plans-for-future-public-food-truck-park1/
-- **Community events:** Winter Fest is scheduled for Fri Dec 11, 2026 (6-9 PM CT) at The Lakehouse, 630 Sam Houston Dr, per the Colony community calendar: https://thecolonybastroptexas.netlify.app/community-calendar/ . Check the calendar for changes.
+- **Community events:** Winter Fest was scheduled for Fri Dec 11, 2026 (6-9 PM CT) at The Lakehouse, 630 Sam Houston Dr, per the Colony community calendar (that date has passed): https://thecolonybastroptexas.netlify.app/community-calendar/ . Check the calendar for upcoming events.
 
 ## Del Webb Austin at Lost Pines (inside The Colony, 55+)
 - Age-restricted community. Builder page: https://www.delwebb.com/homes/texas/austin/bastrop/del-webb-austin-at-lost-pines-211490
