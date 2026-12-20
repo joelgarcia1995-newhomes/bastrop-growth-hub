@@ -33,7 +33,7 @@ colonytx.com is the developer's site, checked 2026-12-08. It is not the district
 | Expected revenue | About $6 million a year | Secondary — TBD — needs primary source (district page also cited; figure not tied to it in the repo) | https://communityimpact.com/bastrop-cedar-creek/education/bastrop-isd-seeks-first-tax-hike-in-21-years/ (2026-08-31) | 2026-12-08 |
 | District FAQ example | About $32 a year for a $378,000 home with the $140,000 homestead exemption | Primary (district FAQ) | https://www.bisdtx.org/about-bisd/board-of-trustees/elections/vatre | 2026-12-08 |
 | Context | First proposed tax hike in 21 years | Secondary — TBD — needs primary source | Community Impact 2026-08-31 (link above) | 2026-12-08 |
-| Result | Reported rejected | Secondary — TBD — needs primary source (county canvass) | https://communityimpact.com/central-austin/election/an-affordability-election-texans-largely-voted-down-tax-bond-measures-nov-3/ (2026-11-12) | 2026-12-08 |
+| Result | Reported rejected | Primary: district's Nov 4, 2026 message says Prop A failed with 33.67% support (2026-12-18 audit; URL not captured). County canvass not checked | https://communityimpact.com/central-austin/election/an-affordability-election-texans-largely-voted-down-tax-bond-measures-nov-3/ (2026-11-12) | 2026-12-08 |
 | Vote totals | TBD — needs primary source | TBD — needs primary source | — | — |
 
 ## Budget and tax bills

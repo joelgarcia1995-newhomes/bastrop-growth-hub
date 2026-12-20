@@ -2,6 +2,13 @@
 
 Newest first. Dates are America/Chicago.
 
+## 2026-12-18 (later): align corridors and reference tables with the audit
+- `corridors/` and `reference/` were drafted in parallel with the 2026-12-18 audit and still had pre-audit wording. Aligned them with the audited source files.
+- Old Iron Bridge: cost removed (UNVERIFIED per `retail-and-openings.md`). "About 11 years" removed; it is no longer in the source file.
+- Dec 8 council consent agenda: now shows 4-0 per draft Dec 8 minutes (wastewater R-2026-182; approval of the Nov 17 minutes). Nov 17 votes are still unconfirmed.
+- Bastrop ISD VATRE: added the district's Nov 4 message (Prop A failed, 33.67% support). The county canvass is still not checked.
+- Kung Fu Tea and the Bastropia data-center summary notes match the audit.
+
 ## 2026-12-18
 - `corridors/`: added `corridor-guide.md` (buyer-facing), `corridors.json` (structured index) and `README.md`. Built only from facts already in this repo as of the 2026-12-08 snapshot. No new research and no re-checks. Re-check by 2027-01-08.
 - `scripts/check_corridors.py`: checks that each corridor fact's numbers and URLs appear in its cited repo file.

@@ -1,6 +1,6 @@
 # Bastrop growth corridors: a buyer's guide
 
-**Facts as of 2026-12-08 (CT). Compiled 2026-12-18. Re-check by 2027-01-08.** After that date, open each source link again before you repeat a fact.
+**Facts as of 2026-12-08 (CT), with 2026-12-18 audit updates where noted. Compiled 2026-12-18. Re-check by 2027-01-08.** After that date, open each source link again before you repeat a fact.
 
 This guide compares four parts of Bastrop's growth story. Every fact comes from a file already in this repo, and each one names that file and the original source. Nothing was re-checked after 2026-12-08. The same facts, in structured form, are in [`corridors.json`](corridors.json).
 
@@ -19,9 +19,9 @@ Planned is not open. Nothing here predicts home values, drive times, job counts 
 | Corridor | What is open or in use | What is coming (not open) | Biggest open question | Repo files |
 |---|---|---|---|---|
 | **SH 71** | Ross Rd and Kellam Rd overpasses. 2026 restaurant openings at Sendero and Burleson Crossing East | Tucker Hill Ln overpass (under construction), Pope Bend Rd overpass, Burlington, Buffalo Wild Wings | Target at Sendero has no formal announcement | `roads-and-infrastructure.md`, `retail-and-openings.md`, `data-centers-and-power.md` |
-| **FM 969 / FM 1209** | SpaceX Starlink factory at 858 FM 1209 | FM 969 / FM 1209 signal (not confirmed operating), wastewater line (complete, not yet in service), on-site turbine application | Whether the signal is working | `employers.md`, `roads-and-infrastructure.md`, `data-centers-and-power.md` |
+| **FM 969 / FM 1209** | SpaceX Starlink factory at 858 FM 1209 | FM 969 / FM 1209 signal (not confirmed operating), wastewater line (complete, not yet in service), on-site turbine application | Whether the signal is working; wastewater in-service date | `employers.md`, `roads-and-infrastructure.md`, `data-centers-and-power.md` |
 | **Downtown / Old Iron Bridge** | Old Iron Bridge, open to walkers since Dec 3, 2026 | City-proposed downtown storefront rules | Whether the storefront rules were adopted | `retail-and-openings.md` |
-| **Bastrop ISD and taxes** | 2026-27 school year under way. Colony Oaks Elementary inside The Colony | 2026 tax bills due 2027-02-01 | Official canvass of the Nov 3 tax-rate election | `schools.md`, `the-colony.md` |
+| **Bastrop ISD and taxes** | 2026-27 school year under way. Colony Oaks Elementary inside The Colony | 2026 tax bills due 2027-02-01 | Official county canvass of the Nov 3 tax-rate election (district says it failed) | `schools.md`, `the-colony.md` |
 
 ---
 
@@ -60,7 +60,7 @@ Completion dates are agency estimates.
 - **Buffalo Wild Wings:** Nov 3 filing for a $250,000 renovation of a 4,659 sq ft space at Sendero. [Bastrop EDC, 2026-11-05](https://www.bastropedc.org/media-center/news/p/item/70332/buffalo-wild-wings-plans-bastrop-debut)
 - **Kung Fu Tea:** Burleson Crossing East. It was hiring ahead of a November opening; the opening is not confirmed in this repo. [Community Impact, 2026-10-20](https://communityimpact.com/bastrop-cedar-creek/dining/kung-fu-tea-nears-bastrop-debut/)
 
-**Bastrop West land use (per draft minutes):** at the Nov 17, 2026 special council meeting, Ordinance 2026-48 (future land use change, 157.814 acres) and Ordinance 2026-49 (rezoning to a PDD on about 157 and 221.825 acres at 169 FM 20) passed 5-0. Final approval of those minutes was not confirmed as of 2026-12-08. [Dec 8 council packet, pp. 270-277](https://mccmeetings.blob.core.usgovcloudapi.net/bastroptx-pubu/MEET-Packet-3c879903a96c42949b712a7a5a15c56f.pdf) via `area-growth/data-centers-and-power.md`.
+**Bastrop West land use (per draft minutes):** at the Nov 17, 2026 special council meeting, Ordinance 2026-48 (future land use change, 157.814 acres) and Ordinance 2026-49 (rezoning to a PDD on about 157 and 221.825 acres at 169 FM 20) passed 5-0. The Dec 8 consent agenda, which included approving those minutes, passed 4-0, but that comes from the **draft** Dec 8 minutes (2026-12-18 audit; exact document URL not captured in the repo). Treat the Nov 17 votes as unconfirmed and keep saying "per draft minutes." [Dec 8 council packet, pp. 270-277](https://mccmeetings.blob.core.usgovcloudapi.net/bastroptx-pubu/MEET-Packet-3c879903a96c42949b712a7a5a15c56f.pdf) via `area-growth/data-centers-and-power.md`.
 
 ### Communities on this corridor in the repo
 - **The Colony:** described as "near SH 71." See `communities/the-colony.md`.
@@ -83,7 +83,7 @@ Prices, dues and inventory are in those files and change weekly. Open the builde
 
 ### Roads and utilities
 - **FM 969 / FM 1209 signal (UNDER CONSTRUCTION; not confirmed operating):** TxDOT said installation began in October with the signal due "no later than Nov. 30." Estimated $1.12M for design, construction and state oversight, reported as funded by SpaceX. As of 2026-12-05, Bastropia (secondary) could not confirm the signal was on. Don't tell a buyer it works until TxDOT or a site visit confirms it. [Community Impact, 2026-11-24](https://communityimpact.com/bastrop-cedar-creek/transportation/1-12m-in-upgrades-advance-at-fm-969-and-fm-1209/) via `area-growth/roads-and-infrastructure.md`.
-- **Wastewater line:** a City of Bastrop staff report (Dec 8, 2026, consent item 8L) says the line serving SpaceX along FM 969 "is complete and will be put into service soon." The council vote is not confirmed in this repo. [Dec 8 council packet](https://mccmeetings.blob.core.usgovcloudapi.net/bastroptx-pubu/MEET-Packet-3c879903a96c42949b712a7a5a15c56f.pdf) via `roads-and-infrastructure.md`.
+- **Wastewater line:** a City of Bastrop staff report (Dec 8, 2026, consent item 8L, R-2026-182) says the line serving SpaceX along FM 969 "is complete and will be put into service soon." The consent agenda passed 4-0 per the **draft** Dec 8 minutes (2026-12-18 audit; exact document URL not captured). No in-service date is published. [Dec 8 council packet](https://mccmeetings.blob.core.usgovcloudapi.net/bastroptx-pubu/MEET-Packet-3c879903a96c42949b712a7a5a15c56f.pdf) via `roads-and-infrastructure.md`.
 - **FM 1209 at SH 71:** final design, bids expected in 2030. PLANNED. See section 1.
 
 ---
@@ -92,7 +92,7 @@ Prices, dues and inventory are in those files and change weekly. Open the builde
 
 The repo's downtown coverage is thin. It lists no downtown business openings for 2026.
 
-- **Old Iron Bridge (OPEN to walkers):** reopened Dec 3, 2026 after about 11 years and roughly $11.2M in design and construction contracts. [Statesman, 2026-12-05](https://www.statesman.com/news/local/bastrop/article/bastrop-old-iron-bridge-reopens-22552973.php) (secondary) via `area-growth/retail-and-openings.md`.
+- **Old Iron Bridge (OPEN to pedestrians):** reopened with a ribbon cutting on Thursday, Dec. 3, 2026. [Statesman, 2026-12-05](https://www.statesman.com/news/local/bastrop/article/bastrop-old-iron-bridge-reopens-22552973.php) (secondary) via `area-growth/retail-and-openings.md`. **Cost left out:** the repo's 2026-12-18 audit found no official source for the reported cost, so it is UNVERIFIED. Don't describe the bridge as open to cars.
 - **Downtown storefront rules (PROPOSED):** the City proposed rules to bring more customer-facing businesses to downtown storefronts. No adoption vote is recorded in this repo. [Community Impact, 2026-10-16](https://communityimpact.com/bastrop-cedar-creek/government/bastrop-looks-to-boost-business-in-historic-downtown/)
 - **For more:** Bastrop EDC's roundup of ten business updates (2026-11-12). The repo takes no facts from it. [Bastrop EDC](https://www.bastropedc.org/media-center/news/p/item/70411/10-bastrop-business-updates-to-know)
 
@@ -110,7 +110,7 @@ This applies across every corridor. Attendance zones and tax rates depend on the
 
 ### The 2026 school tax-rate election
 - Bastrop ISD put a 1.3-cent voter-approval tax rate election (VATRE) on the Nov 3, 2026 ballot. It was expected to raise about $6 million a year. [District VATRE page](https://www.bisdtx.org/about-bisd/board-of-trustees/elections/vatre); [Community Impact, 2026-08-31](https://communityimpact.com/bastrop-cedar-creek/education/bastrop-isd-seeks-first-tax-hike-in-21-years/)
-- **Result:** a Community Impact roundup (2026-11-12) reports that this proposal, the district's first proposed tax hike in 21 years, was rejected. This is a secondary source; the official canvass is not in this repo. [Community Impact](https://communityimpact.com/central-austin/election/an-affordability-election-texans-largely-voted-down-tax-bond-measures-nov-3/)
+- **Result:** Prop A failed with 33.67% support, per the Bastrop ISD superintendent's Nov 4, 2026 message on bisdtx.org (checked in the 2026-12-18 audit; exact URL not captured in the repo). A Community Impact roundup (2026-11-12, secondary) also reports it rejected. The county's official canvass was not checked, so treat vote counts as unofficial. [Community Impact](https://communityimpact.com/central-austin/election/an-affordability-election-texans-largely-voted-down-tax-bond-measures-nov-3/) via `area-growth/schools.md`.
 - Trustees adopted the 2026-27 budget on June 16, 2026 with a planned $1.7 million draw from fund balance. [Community Impact, 2026-08-31](https://communityimpact.com/bastrop-cedar-creek/education/bastrop-isd-seeks-first-tax-hike-in-21-years/)
 
 ### Property tax bills
@@ -130,7 +130,9 @@ These items are in the repo but are tagged UNVERIFIED or were not checked, so th
 - Target at Sendero (no formal announcement).
 - TCEQ's registration letter for the SpaceX turbines (no public link captured).
 - Cedar Creek-area data-center acreage (paywalled teaser).
-- Bastropia's summary of the city's data-center code (not checked against the ordinance text).
+- Bastropia's summary of the city's data-center code. The audit checked it against the **draft** Ordinance 2026-50 and found it incomplete; the final adopted text is unconfirmed.
+- The Old Iron Bridge's cost (no official source; see `area-growth/retail-and-openings.md`).
+- Whether Kung Fu Tea opened in November (UNVERIFIED as of the 2026-12-18 audit).
 
 These items have sources but no corridor in the repo, so they aren't placed on one: the Bastrop H-E-B plus! renovation (Hasler Blvd), Starbucks at Bastrop Grove, Taco Casa on Chestnut Street, and Lupita's Kitchen in Cedar Creek. See `area-growth/retail-and-openings.md`.
 
