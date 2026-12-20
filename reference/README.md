@@ -31,7 +31,8 @@ Grouped so a collaborator can pick one and close it. Add the link and retrieval 
 - Grades, addresses and attendance zones for Creekside MS, Cedar Creek HS, Riverside / Bastrop MS and Bastrop HS, from Bastrop ISD (current sources: colonytx.com and a maintainer guide).
 - Which middle school serves each New Colony / Riverside address. colonytx.com says "Riverside or Bastrop Middle School."
 - Campus assignments for Adelton. KB's page says only "Bastrop ISD."
-- Nov 3, 2026 VATRE result from the county canvass (current source: a Community Impact roundup).
+- Nov 3, 2026 VATRE result from the county canvass. Current sources: the district's Nov 4 message (Prop A failed, 33.67% support) and a Community Impact roundup. The county's official results page could not be opened on 2026-12-18, so vote counts stay unofficial. TBD — needs primary source.
+- Exact URL of the superintendent's Nov 4, 2026 message on bisdtx.org (the facts were checked 2026-12-18; the link was not captured). TBD — needs primary source.
 - June 16, 2026 budget adoption and the $1.7M fund-balance draw, from district board records.
 
 **Corridors**
@@ -42,7 +43,7 @@ Grouped so a collaborator can pick one and close it. Add the link and retrieval 
 - CTRMA 71 Toll Lane: status and open date are not stated in the repo.
 - SH 95 (TX-95): no TxDOT project, cost or schedule is in the repo. The corridor line in `roads-and-infrastructure.md` cites the SH 71 East page, which may not cover SH 95.
 - FM 969 / FM 1209 signal: confirm it is operating.
-- SpaceX wastewater line (Dec 8 consent item): council vote.
+- SpaceX wastewater line (Dec 8 consent item 8L, R-2026-182): passed 4-0 per the **draft** Dec 8 minutes. Needs the approved minutes, and the exact URL of the City's Dec 16, 2026 special-meeting packet that holds the draft. TBD — needs primary source.
 
 **Milestones**
 - SpaceX $17.3M state grant: announcement date.
@@ -50,5 +51,6 @@ Grouped so a collaborator can pick one and close it. Add the link and retrieval 
 - TCEQ turbine registration No. 185366: public link.
 - Daimler "Project Hercules": San Marcos council record.
 - Taylor "Fab 2" item: council vote.
-- Nov 17, 2026 council minutes: final approval.
-- Watch-list dates that passed after the snapshot (Dec 8, Dec 10, Dec 14): outcomes not recorded.
+- Nov 17, 2026 council minutes: approved on the Dec 8 consent agenda (4-0) per the **draft** Dec 8 minutes. Needs the approved Dec 8 minutes. TBD — needs primary source.
+- Exact URL of the City's Nov 17, 2026 packet with the draft Ordinance 2026-50 text (checked 2026-12-18; link not captured). TBD — needs primary source.
+- Watch-list dates that passed after the snapshot (Dec 10, Dec 14): outcomes not recorded.

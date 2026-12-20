@@ -2,6 +2,10 @@
 
 Newest first. Dates are America/Chicago.
 
+## 2026-12-18 (latest): TBD register catches up with the audit
+- Looked for official links for the draft Dec 8 council minutes (City's Dec 16, 2026 special-meeting packet), the Nov 17 packet, the Bastrop ISD Nov 4 message and the county canvass of the Nov 3 VATRE. None could be found or opened on 2026-12-18, so no links were added.
+- `reference/README.md` TBD register now lists each missing link as TBD, and no longer lists the Dec 8 outcome and the wastewater vote as unrecorded (both are recorded per the draft Dec 8 minutes).
+
 ## 2026-12-18 (later): align corridors and reference tables with the audit
 - `corridors/` and `reference/` were drafted in parallel with the 2026-12-18 audit and still had pre-audit wording. Aligned them with the audited source files.
 - Old Iron Bridge: cost removed (UNVERIFIED per `retail-and-openings.md`). "About 11 years" removed; it is no longer in the source file.
